@@ -26,3 +26,11 @@ Implementasi ini membangun ulang fitur utama, bukan kode asli situs referensi. W
 - Foto galeri di-load dari URL penerbit eksternal sehingga perangkat harus terhubung ke internet. Hak foto tetap milik pemilik/penerbit sumber.
 - Galeri model 2026 adalah referensi katalog; skema DP/angsuran tetap hanya berasal dari workbook FIFGROUP yang diunggah. Model yang tidak memiliki sheet pada workbook tidak otomatis memiliki simulasi kredit.
 - Katalog resmi AHM: https://www.astra-honda.com/product
+
+
+## Pembaruan identitas dealer CAM
+- Nama homepage: Pos Honda Cisaranten - CAM.
+- Logo Cemara Agung Motor ditempatkan di `cam-logo.jpg`.
+- WhatsApp Bisnis: 0881-2277-642 (tautan wa.me menggunakan format internasional 628812277642).
+- Alamat: Jl. Cisaranten Kulon Blok CK No. 2, Sukamiskin, Arcamanik, Kota Bandung.
+- Nomor WhatsApp juga dipakai otomatis pada tombol chat dan pesan simulasi kredit.
