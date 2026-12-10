@@ -1,1 +1,32 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800&family=Manrope:wght@700;800&display=swap');*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#19191b;font-family:'DM Sans',sans-serif}header{height:72px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee;position:sticky;top:0;background:#fffffff2;z-index:5}.brand{font-weight:900;color:#c90016;text-decoration:none;letter-spacing:.1em}.brand small{display:block;color:#222;font-size:9px}nav{display:flex;gap:28px}nav a{color:#333;text-decoration:none;font-size:13px;font-weight:700}.chat,.btn{background:#c90016;color:white;padding:13px 19px;border-radius:5px;text-decoration:none;font-size:13px;font-weight:800;border:0;cursor:pointer}.hero{padding:75px 9%;background:#f8f7f5;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:550px}.eyebrow{font-size:10px;letter-spacing:.18em;color:#c90016;font-weight:900}h1,h2{font-family:Manrope,sans-serif;letter-spacing:-.05em}h1{font-size:clamp(45px,6vw,72px);line-height:1.05;margin:18px 0}h1 em{color:#c90016;font-style:normal}.hero p,.section>p,.contact p{color:#707078;line-height:1.8;max-width:500px;font-size:14px}.stats{display:flex;gap:35px;margin-top:35px}.stats b{font-size:22px}.stats small{display:block;font-size:10px;color:#777;font-weight:500}.art{height:350px;position:relative;display:grid;place-items:center}.disc{position:absolute;width:300px;height:300px;border-radius:50%;background:linear-gradient(140deg,#e00020,#870010)}.bike{font-size:170px;z-index:1}.float{position:absolute;bottom:5px;left:0;background:white;padding:17px 22px;box-shadow:0 12px 40px #0002;border-radius:7px;font-size:9px;color:#c90016;font-weight:800}.float strong,.float small{display:block;color:#222;font-size:17px;margin:6px 0}.float small{font-size:10px;color:#777;font-weight:400}.section{padding:75px 9%}.section h2,.contact h2{font-size:38px;margin:10px 0}.panel{max-width:700px;border:1px solid #eee;border-radius:9px;padding:28px;margin-top:25px}.panel label{display:block;font-size:12px;font-weight:800;margin:16px 0}.panel select,.panel input,.section input,.section select{display:block;width:100%;padding:13px;border:1px solid #ddd;border-radius:5px;margin-top:8px;background:white;font:inherit}.price{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid #eee;color:#777;font-size:12px}.price strong{font-size:17px;color:#222}.panel button,.budget button{padding:12px 15px;background:#222;color:white;border:0;border-radius:5px;font-weight:700}.result{background:#fff3f4;padding:20px;margin:22px 0;display:flex;flex-direction:column;gap:8px}.result small{color:#c90016;font-weight:800;letter-spacing:.14em}.result strong{font:800 30px Manrope}.result span,.panel>small{font-size:11px;color:#777}.soft{background:#f8f7f5}.soft>input,.soft>select{display:inline-block;width:min(48%,350px);margin:20px 8px 20px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}.card{background:white;padding:18px;border:1px solid #eee;border-radius:7px}.card small{color:#c90016;font-size:9px;font-weight:800}.card h3{font-size:15px}.card p{font-size:13px}.card button{border:0;background:#fff0f1;color:#c90016;padding:10px;border-radius:4px;font-weight:800}.budget{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;max-width:800px}.budget input,.budget select{margin:0}.contact{padding:50px 9%;background:#c90016;color:white;display:flex;justify-content:space-between;align-items:center}.contact .eyebrow{color:#ffd6da}.contact p{color:#ffe6e8}.white{background:white;color:#c90016}footer{padding:30px 9%;font-size:12px;color:#666}footer small{display:block;margin-top:15px}@media(max-width:700px){header{padding:0 5%}nav{display:none}.chat{font-size:11px;padding:10px}.hero{padding:45px 7%;grid-template-columns:1fr}.art{height:260px}.disc{width:220px;height:220px}.bike{font-size:130px}.section{padding:55px 7%}.grid{grid-template-columns:1fr 1fr}.budget{grid-template-columns:1fr}.contact{padding:40px 7%;display:block}.contact .btn{display:inline-block;margin-top:15px}}@media(max-width:430px){.grid{grid-template-columns:1fr}.stats{gap:20px}.stats b{font-size:19px}.soft>input,.soft>select{width:100%}}
+
+/* Mobile layout repair: keep CTA and explanatory copy on separate rows */
+.panel { display:block; width:100%; overflow:hidden; }
+.panel #apply { display:flex; width:100%; min-height:52px; margin:20px 0 16px; align-items:center; justify-content:center; text-align:center; white-space:normal; line-height:1.35; }
+.panel > small { display:block; clear:both; width:100%; margin:12px 0 0; line-height:1.65; }
+.panel .result { width:100%; }
+.panel label { line-height:1.45; }
+.panel select, .panel input { min-width:0; }
+#findDp { margin-top:2px; }
+.model-showcase { background:#fff; }
+.showcase-intro { max-width:720px; color:#73737a; line-height:1.7; }
+.photo-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin-top:24px; }
+.photo-card { overflow:hidden; border:1px solid #eee; border-radius:10px; background:#fff; box-shadow:0 8px 25px #00000008; }
+.photo-card img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#f5f5f5; }
+.photo-card div { padding:17px; }
+.photo-card span { color:#c90016; font-size:9px; font-weight:900; letter-spacing:.14em; }
+.photo-card h3 { margin:8px 0; font:800 18px Manrope,sans-serif; }
+.photo-card p { color:#73737a; font-size:12px; line-height:1.65; margin:0; }
+.official-models { margin-top:28px; padding:22px; border-radius:9px; background:#f8f7f5; }
+.official-models h3 { font:800 18px Manrope,sans-serif; margin:0 0 15px; }
+.model-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.model-chips span { padding:8px 11px; background:white; border:1px solid #e9e5e2; border-radius:30px; font-size:11px; font-weight:700; }
+.official-link { display:inline-block; margin-top:18px; color:#c90016; font-weight:800; font-size:12px; text-decoration:none; }
+.photo-note { font-size:10px !important; color:#85858a !important; margin-top:14px; line-height:1.6; }
+@media(max-width:700px) {
+  .panel { padding:20px; }
+  .panel #apply { margin:22px 0 16px; }
+  .photo-grid { grid-template-columns:1fr; gap:13px; }
+  .photo-card img { aspect-ratio:16/10; }
+  .official-models { padding:17px; }
+}

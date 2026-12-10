@@ -17,3 +17,12 @@ Upload semua file dalam folder ini ke satu repository GitHub. Di Vercel pilih Ad
 
 ## Catatan
 Implementasi ini membangun ulang fitur utama, bukan kode asli situs referensi. Workbook berisi 62 sheet/model (bukan 62). Foto produk/sales tidak ada di workbook sehingga belum disertakan. Nomor WhatsApp mengikuti nomor yang tercantum pada situs referensi; ubah konstanta WA di app.js jika perlu. Angka ditampilkan sesuai sumber dan perlu konfirmasi sebelum transaksi.
+
+
+## Pembaruan versi mobile + galeri model 2026
+- Memperbaiki layout tombol "Ajukan via WhatsApp" agar tidak bertumpuk dengan catatan pembiayaan pada layar HP.
+- Menambahkan galeri referensi foto BeAT Series, PCX160, ADV/Forza/Stylo/Vario, dan foto showroom.
+- Menambahkan daftar model matic yang tercantum di katalog resmi Astra Honda Motor: BeAT, BeAT Street, Genio, Scoopy, Vario 125, Vario 125 Street, Vario Evo 160, Stylo 160, PCX160, ADV160, dan Forza.
+- Foto galeri di-load dari URL penerbit eksternal sehingga perangkat harus terhubung ke internet. Hak foto tetap milik pemilik/penerbit sumber.
+- Galeri model 2026 adalah referensi katalog; skema DP/angsuran tetap hanya berasal dari workbook FIFGROUP yang diunggah. Model yang tidak memiliki sheet pada workbook tidak otomatis memiliki simulasi kredit.
+- Katalog resmi AHM: https://www.astra-honda.com/product
